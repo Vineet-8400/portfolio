@@ -1,0 +1,39 @@
+.autorotate{
+    animation: AutoRotateAnimation;
+    animation-timeline: view();
+}
+
+@keyframes AutoRotateAnimation{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
+
+.autoShow{
+    animation: text_appear both;
+    animation-timeline: view();
+    animation-range:entry 20% cover 100vh;
+}
+
+@keyframes text_appear {
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.circular_text{
+    width: 90%;
+}

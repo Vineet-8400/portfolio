@@ -1,0 +1,16 @@
+.slide-text{
+    position: relative;
+    animation: slideText ;
+    animation-duration: 1s;
+}
+
+@keyframes slideText {
+    from{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
